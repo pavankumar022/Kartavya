@@ -6,7 +6,7 @@ A modern, AI-powered civic issue reporting platform that enables citizens to rep
 
 ## 🌟 Key Features
 
-### 🤖 AI-Powered Analysis.
+### 🤖 AI-Powered Analysis
 - **Advanced Object Detection**: Uses TensorFlow.js and COCO-SSD (MobileNet V2) for real-time image analysis
 - **Smart Classification**: Automatically detects and classifies:
   - Potholes and road damage
