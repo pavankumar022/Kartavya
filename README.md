@@ -9,11 +9,7 @@
 [![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-Object_Detection-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://tensorflow.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 
----
 
-<video src="https://github.com/user-attachments/assets/f5d8e715-cde9-4dc3-a40d-db092343823a" width="100%" autoplay loop muted playsinline></video>
-
----
 
 ```
   ██╗  ██╗ █████╗ ██████╗ ████████╗ █████╗ ██╗   ██╗██╗   ██╗ █████╗ 
